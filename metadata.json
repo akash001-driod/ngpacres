@@ -1,0 +1,8 @@
+{
+  "name": "South Nagpur Real Estate Investment - High Conversion Landing Page",
+  "description": "An investor-focused, high-performance real estate landing page optimized for lead generation, featuring AIDA framework, FOMO triggers, and mobile-first design for Nagpur MIDC plots.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
